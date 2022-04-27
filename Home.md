@@ -6,7 +6,7 @@
       <nav>
   <h3>Isai Laredo</h3>
        
-       <h2>WDD 230 Assignment Portal</h2>
+  <h2>WDD 230 Assignment Portal</h2>
   
      
     </nav>
